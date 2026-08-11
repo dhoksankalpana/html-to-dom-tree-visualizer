@@ -1,0 +1,991 @@
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at top left,
+      #172554 0,
+      transparent 35%
+    ),
+    #020617;
+  color: #e2e8f0;
+}
+
+
+/* ================= HEADER ================= */
+
+.top-header {
+  min-height: 90px;
+  padding: 20px 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: rgba(15, 23, 42, 0.92);
+
+  border-bottom:
+    1px solid #1e293b;
+}
+
+
+.brand-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+
+.logo {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #2563eb;
+
+  border-radius: 12px;
+
+  color: white;
+
+  font-size: 19px;
+  font-weight: bold;
+}
+
+
+.top-header h1 {
+  margin: 0;
+
+  font-size: 26px;
+  font-weight: 700;
+
+  color: #f8fafc;
+}
+
+
+.top-header p {
+  margin: 5px 0 0;
+
+  color: #94a3b8;
+
+  font-size: 13px;
+}
+
+
+.technology-badge {
+  padding: 9px 15px;
+
+  border: 1px solid #334155;
+
+  border-radius: 20px;
+
+  color: #93c5fd;
+
+  background: #0f172a;
+
+  font-size: 12px;
+}
+
+
+/* ================= MAIN ================= */
+
+.main-content {
+  max-width: 1500px;
+
+  margin: auto;
+
+  padding: 30px 45px;
+
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 25px;
+}
+
+
+/* ================= CARDS ================= */
+
+.editor-card,
+.tree-card,
+.information-card {
+
+  background:
+    rgba(15, 23, 42, 0.9);
+
+  border:
+    1px solid #1e293b;
+
+  border-radius: 14px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+
+.section-header {
+  min-height: 75px;
+
+  padding: 17px 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  border-bottom:
+    1px solid #1e293b;
+}
+
+
+.section-header h2,
+.information-header h2 {
+  margin: 0;
+
+  font-size: 18px;
+
+  color: #f8fafc;
+}
+
+
+.section-header p,
+.information-header p {
+  margin: 5px 0 0;
+
+  color: #64748b;
+
+  font-size: 12px;
+}
+
+
+/* ================= EDITOR ================= */
+
+.editor-actions {
+  display: flex;
+
+  gap: 8px;
+}
+
+
+.secondary-button,
+.clear-button {
+
+  padding: 8px 12px;
+
+  border-radius: 7px;
+
+  font-size: 12px;
+
+  cursor: pointer;
+}
+
+
+.secondary-button {
+
+  border:
+    1px solid #334155;
+
+  background: #172033;
+
+  color: #cbd5e1;
+}
+
+
+.secondary-button:hover {
+
+  background: #1e293b;
+}
+
+
+.clear-button {
+
+  border:
+    1px solid #7f1d1d;
+
+  background: #450a0a;
+
+  color: #fca5a5;
+}
+
+
+.clear-button:hover {
+
+  background: #7f1d1d;
+}
+
+
+/* ================= CODE AREA ================= */
+
+.editor-wrapper {
+
+  height: 390px;
+
+  display: flex;
+
+  background: #020617;
+
+  overflow: hidden;
+}
+
+
+.line-numbers {
+
+  width: 50px;
+
+  padding-top: 22px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: flex-end;
+
+  padding-right: 12px;
+
+  background: #0b1120;
+
+  color: #475569;
+
+  font-family:
+    Consolas,
+    monospace;
+
+  font-size: 13px;
+
+  line-height: 1.8;
+
+  user-select: none;
+}
+
+
+.html-editor {
+
+  flex: 1;
+
+  height: 100%;
+
+  padding: 20px;
+
+  resize: none;
+
+  outline: none;
+
+  border: none;
+
+  background: transparent;
+
+  color: #7dd3fc;
+
+  font-family:
+    Consolas,
+    "Courier New",
+    monospace;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+
+  tab-size: 2;
+}
+
+
+.html-editor::selection {
+
+  background: #1e3a8a;
+}
+
+
+.generate-button {
+
+  width: calc(100% - 40px);
+
+  margin: 20px;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #4f46e5
+    );
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+
+.generate-button:hover {
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 8px 20px
+    rgba(37, 99, 235, 0.3);
+}
+
+
+.generate-button span {
+
+  margin-right: 7px;
+}
+
+
+/* ================= ERROR ================= */
+
+.error-message {
+
+  margin: 12px 20px 0;
+
+  padding: 10px 13px;
+
+  border-radius: 7px;
+
+  background: #450a0a;
+
+  border:
+    1px solid #7f1d1d;
+
+  color: #fca5a5;
+
+  font-size: 12px;
+}
+
+
+/* ================= TREE ================= */
+
+.tree-view {
+
+  height: 475px;
+
+  padding: 22px;
+
+  overflow: auto;
+
+  background: #020617;
+}
+
+
+.tree-view::-webkit-scrollbar {
+
+  width: 8px;
+  height: 8px;
+}
+
+
+.tree-view::-webkit-scrollbar-track {
+
+  background: #020617;
+}
+
+
+.tree-view::-webkit-scrollbar-thumb {
+
+  background: #334155;
+
+  border-radius: 10px;
+}
+
+
+/* ================= EMPTY TREE ================= */
+
+.empty-tree {
+
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-direction: column;
+
+  text-align: center;
+}
+
+
+.empty-tree-icon {
+
+  width: 65px;
+  height: 65px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin-bottom: 15px;
+
+  border-radius: 14px;
+
+  background: #172033;
+
+  font-size: 28px;
+}
+
+
+.empty-tree h3 {
+
+  margin: 0;
+
+  color: #cbd5e1;
+
+  font-size: 16px;
+}
+
+
+.empty-tree p {
+
+  color: #64748b;
+
+  font-size: 12px;
+}
+
+
+/* ================= TREE STATUS ================= */
+
+.tree-status {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  padding: 7px 11px;
+
+  border-radius: 20px;
+
+  background: #0f172a;
+
+  color: #64748b;
+
+  font-size: 11px;
+}
+
+
+.status-dot {
+
+  width: 7px;
+  height: 7px;
+
+  border-radius: 50%;
+
+  background: #475569;
+}
+
+
+.status-dot.active {
+
+  background: #22c55e;
+
+  box-shadow:
+    0 0 8px #22c55e;
+}
+
+
+/* ================= DOM NODE ================= */
+
+.tree-root {
+
+  min-width: max-content;
+}
+
+
+.tree-node {
+
+  min-height: 38px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  margin-bottom: 3px;
+
+  padding: 5px 9px;
+
+  border-radius: 7px;
+
+  cursor: pointer;
+
+  transition: 0.15s;
+
+  white-space: nowrap;
+}
+
+
+.tree-node:hover {
+
+  background: #172033;
+}
+
+
+.tree-node.selected-node {
+
+  background: #172554;
+
+  outline:
+    1px solid #2563eb;
+
+  box-shadow:
+    0 0 15px
+    rgba(37, 99, 235, 0.15);
+}
+
+
+/* ================= EXPAND BUTTON ================= */
+
+.expand-button {
+
+  width: 21px;
+  height: 21px;
+
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  color: #94a3b8;
+
+  cursor: pointer;
+
+  font-size: 10px;
+}
+
+
+.expand-button:hover {
+
+  color: white;
+}
+
+
+.expand-placeholder {
+
+  width: 21px;
+}
+
+
+/* ================= TREE LINES ================= */
+
+.tree-line {
+
+  color: #475569;
+
+  font-family:
+    Consolas,
+    monospace;
+
+  font-size: 13px;
+}
+
+
+/* ================= ELEMENT ICON ================= */
+
+.element-icon {
+
+  width: 25px;
+  height: 25px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 6px;
+
+  background: #172554;
+
+  color: #60a5fa;
+
+  font-family: monospace;
+
+  font-size: 10px;
+
+  font-weight: bold;
+}
+
+
+.tag-name {
+
+  color: #f8fafc;
+
+  font-family:
+    Consolas,
+    monospace;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+
+/* ================= ATTRIBUTES ================= */
+
+.attribute-list {
+
+  display: flex;
+
+  gap: 7px;
+
+  margin-left: 5px;
+}
+
+
+.attribute {
+
+  color: #fbbf24;
+
+  font-family:
+    Consolas,
+    monospace;
+
+  font-size: 12px;
+}
+
+
+.attribute-value {
+
+  color: #86efac;
+}
+
+
+/* ================= TEXT NODE ================= */
+
+.text-tree-node {
+
+  opacity: 0.9;
+}
+
+
+.text-icon {
+
+  width: 21px;
+  height: 21px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 5px;
+
+  background: #064e3b;
+
+  color: #6ee7b7;
+
+  font-size: 10px;
+
+  font-weight: bold;
+}
+
+
+.text-content {
+
+  color: #a7f3d0;
+
+  font-family:
+    Consolas,
+    monospace;
+
+  font-size: 13px;
+}
+
+
+/* ================= INFORMATION ================= */
+
+.information-card {
+
+  grid-column: 1 / -1;
+
+  padding-bottom: 20px;
+}
+
+
+.information-header {
+
+  padding: 20px;
+
+  border-bottom:
+    1px solid #1e293b;
+}
+
+
+.no-selection {
+
+  min-height: 130px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-direction: column;
+
+  color: #64748b;
+
+  font-size: 13px;
+}
+
+
+.selection-icon {
+
+  margin-bottom: 8px;
+
+  font-size: 24px;
+
+  color: #60a5fa;
+}
+
+
+.node-information {
+
+  padding: 20px;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+
+.info-item {
+
+  min-height: 75px;
+
+  padding: 15px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+
+  background: #0b1120;
+
+  border:
+    1px solid #1e293b;
+
+  border-radius: 9px;
+}
+
+
+.info-label {
+
+  color: #64748b;
+
+  font-size: 11px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.5px;
+}
+
+
+.info-value {
+
+  color: #f8fafc;
+
+  font-family:
+    Consolas,
+    monospace;
+
+  font-size: 14px;
+}
+
+
+.type-value {
+
+  color: #60a5fa;
+}
+
+
+.no-attributes {
+
+  color: #64748b;
+
+  font-size: 12px;
+}
+
+
+.selected-attributes {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 6px;
+}
+
+
+.selected-attribute {
+
+  padding: 5px 8px;
+
+  border-radius: 5px;
+
+  background: #172033;
+
+  font-family:
+    Consolas,
+    monospace;
+
+  font-size: 11px;
+
+  color: #fbbf24;
+}
+
+
+.selected-attribute strong {
+
+  color: #86efac;
+
+  font-weight: normal;
+}
+
+
+.attributes-info {
+
+  grid-column: span 1;
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+
+  min-height: 70px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-direction: column;
+
+  gap: 4px;
+
+  border-top:
+    1px solid #1e293b;
+
+  color: #475569;
+
+  font-size: 11px;
+}
+
+
+.footer p {
+
+  margin: 0;
+
+  color: #64748b;
+}
+
+
+.footer span {
+
+  color: #334155;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1000px) {
+
+  .main-content {
+
+    grid-template-columns: 1fr;
+
+    padding: 25px;
+  }
+
+
+  .information-card {
+
+    grid-column: auto;
+  }
+
+
+  .node-information {
+
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+}
+
+
+@media (max-width: 650px) {
+
+  .top-header {
+
+    padding: 18px;
+
+    align-items: flex-start;
+
+    gap: 15px;
+  }
+
+
+  .technology-badge {
+
+    display: none;
+  }
+
+
+  .main-content {
+
+    padding: 15px;
+  }
+
+
+  .section-header {
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    flex-direction: column;
+  }
+
+
+  .node-information {
+
+    grid-template-columns: 1fr;
+  }
+
+
+  .editor-wrapper {
+
+    height: 350px;
+  }
+}
